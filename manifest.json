@@ -1,0 +1,11 @@
+{
+  "name": "PuzzleKu - Photo Puzzle",
+  "short_name": "PuzzleKu",
+  "description": "Permainan puzzle gambar dari koleksi GitHub atau gambar sendiri.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090e1c",
+  "theme_color": "#0b1020",
+  "icons": []
+}
